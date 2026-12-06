@@ -1,6 +1,6 @@
 # MessagePack hardware interface
 
-Generic MessagePack ros2_control hardware component for interfacing with Arduino RPC.
+Generic MessagePack ros2_control hardware component for interfacing with [Arduino Router](https://docs.arduino.cc/tutorials/uno-q/routerbridge-multilanguage/).
 
 ## Build
 
