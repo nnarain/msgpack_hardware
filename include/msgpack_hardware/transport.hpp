@@ -1,3 +1,10 @@
+//
+// transport.hpp
+//
+// @author Natesh Narain <nnaraindev@gmail.com>
+// @date Dec 06 2026
+//
+
 #ifndef MSGPACK_HARDWARE__TRANSPORT_HPP_
 #define MSGPACK_HARDWARE__TRANSPORT_HPP_
 
@@ -6,6 +13,12 @@
 namespace msgpack_hardware
 {
 
+/**
+ * @brief Transport class for MessagePack RPC communication.
+ *
+ * This class provides an abstraction for communication over Unix sockets or serial ports.
+ * Based on: https://docs.arduino.cc/tutorials/uno-q/routerbridge-multilanguage/
+ */
 class Transport
 {
 public:

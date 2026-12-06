@@ -1,3 +1,10 @@
+//
+// msgpack_hardware.hpp
+//
+// @author Natesh Narain <nnaraindev@gmail.com>
+// @date Dec 06 2026
+//
+
 #ifndef MSGPACK_HARDWARE__MSGPACK_HARDWARE_HPP_
 #define MSGPACK_HARDWARE__MSGPACK_HARDWARE_HPP_
 
@@ -9,7 +16,11 @@
 
 namespace msgpack_hardware
 {
-
+/**
+ * @brief MsgPackHardware class for MessagePack RPC communication.
+ *
+ * This class provides a generic hardware interface using MessagePack RPC for ros2_control.
+ */
 class MsgPackHardware : public hardware_interface::SystemInterface
 {
 public:

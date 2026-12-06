@@ -1,3 +1,10 @@
+//
+// msgpack_hardware.cpp
+//
+// @author Natesh Narain <nnaraindev@gmail.com>
+// @date Dec 06 2026
+//
+
 #include "msgpack_hardware/msgpack_hardware.hpp"
 
 #include <string>
