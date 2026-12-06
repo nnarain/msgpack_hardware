@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<robot name="uno_q_led">
+  <link name="base_link"/>
+  <ros2_control name="uno_q" type="system">
+    <hardware>
+      <plugin>msgpack_hardware/MsgPackHardware</plugin>
+      <param name="transport">unix</param>
+      <param name="path">/var/run/arduino-router.sock</param>
+      <param name="rpc_method">set_led_state</param>
+    </hardware>
+    <gpio name="led">
+      <command_interface name="value"/>
+    </gpio>
+  </ros2_control>
+</robot>

@@ -1,0 +1,10 @@
+controller_manager:
+  ros__parameters:
+    update_rate: 10
+    led_controller:
+      type: forward_command_controller/ForwardCommandController
+
+led_controller:
+  ros__parameters:
+    joints: [led]
+    interface_name: value
