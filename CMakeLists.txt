@@ -32,8 +32,16 @@ install(TARGETS ${PROJECT_NAME} EXPORT export_${PROJECT_NAME}
   LIBRARY DESTINATION lib
   RUNTIME DESTINATION bin
 )
-install(DIRECTORY include/ DESTINATION include)
-install(DIRECTORY examples/ DESTINATION share/${PROJECT_NAME}/examples)
+install(
+  DIRECTORY
+    include/
+  DESTINATION include
+)
+install(
+  DIRECTORY
+    examples
+  DESTINATION share/${PROJECT_NAME}
+)
 
 ament_export_targets(export_${PROJECT_NAME} HAS_LIBRARY_TARGET)
 ament_export_dependencies(hardware_interface rclcpp rclcpp_lifecycle)

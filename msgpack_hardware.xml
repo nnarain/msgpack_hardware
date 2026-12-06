@@ -1,5 +1,5 @@
 <library path="msgpack_hardware">
   <class name="msgpack_hardware/MsgPackHardware" type="msgpack_hardware::MsgPackHardware" base_class_type="hardware_interface::SystemInterface">
-    <description>MessagePack RPC boolean GPIO command interface.</description>
+    <description>Generic hardware interface using MessagePack RPC</description>
   </class>
 </library>
