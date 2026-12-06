@@ -1,6 +1,6 @@
 # MessagePack hardware interface
 
-Generic MessagePack hardware interface for ros2_control.
+Generic MessagePack ros2_control hardware component for interfacing with Arduino RPC.
 
 ## Build
 
